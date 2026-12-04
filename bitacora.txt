@@ -6,3 +6,12 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+05      add
+        commit "Paso 05"
+06      checkout master
+07      branch Herramientas
+        checkout Herramientas
+08      create herramientas.txt
+        edit herramientas.txt
+09      add
+        commit "Paso 09"
