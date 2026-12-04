@@ -44,3 +44,9 @@
         commit "Merge ... Paso 19"
 20      add
         commit "Paso 20"
+21      tag FusionTerminado
+22      push origin master          Conflicto en datosPrueba.txt, se optó por la 
+                                    versión local como solución
+        push origin FusionTerminado
+23      add 
+        commit "Paso 23"
