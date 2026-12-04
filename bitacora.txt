@@ -15,3 +15,7 @@
         edit herramientas.txt
 09      add
         commit "Paso 09"
+15      checkout Herramientas
+16      stash pop
+        edit
+        commit "Paso 16"
