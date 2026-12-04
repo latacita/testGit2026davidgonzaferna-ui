@@ -1,12 +1,16 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Gonzalez Fernandez, David):                                      %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
-        commit "Paso 14"
+01      clone repo
+02      branch DatosPersonales
+        checkout DatosPersonales
+03      edit DatosPrueba.txt
+04      edit bitacora.txt
 05      add
         commit "Paso 05"
 06      checkout master
@@ -23,6 +27,7 @@
                                     fast-forward ya que las ramas DatosPersonales
                                     y Herramientas están por delante de master
 14      add
+        commit "Paso 14"
 15      checkout Herramientas
 16      stash pop
         edit
