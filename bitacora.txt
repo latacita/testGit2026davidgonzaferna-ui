@@ -1,8 +1,13 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Gonzalez Fernandez, David):                                      %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+01      clone repo
+02      branch DatosPersonales
+        checkout DatosPersonales
+03      edit DatosPrueba.txt
+04      edit bitacora.txt
