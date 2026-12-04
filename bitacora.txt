@@ -32,3 +32,15 @@
 16      stash pop
         edit
         commit "Paso 16"
+17      checkout master
+18      Merge Herramientas          Conflicto en el archivo bitacora.txt, se
+                                    ordenaron los eventos como solución, aceptando
+                                    ambas versiones
+        add
+        commit "Merge ... Paso 18"
+19      merge DatosPersonales       Conflicto en bitacora.txt, como solución se 
+                                    usaron ambas versiones ordenando los pasos
+        add
+        commit "Merge ... Paso 19"
+20      add
+        commit "Paso 20"
