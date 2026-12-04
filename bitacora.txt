@@ -6,3 +6,11 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+10      edit herramientas.txt
+11      stash
+12      push origin DatosPersonales
+13      Anotar en paso 12           Ambas fusiones se podrían hacer por 
+                                    fast-forward ya que las ramas DatosPersonales
+                                    y Herramientas están por delante de master
+14      add
+        commit "Paso 14"
