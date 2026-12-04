@@ -1,0 +1,5 @@
+Herramientas utilizadas:
+- Git bash
+- Lector de pdf
+- Github
+***

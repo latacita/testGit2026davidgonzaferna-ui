@@ -6,6 +6,16 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+        commit "Paso 14"
+05      add
+        commit "Paso 05"
+06      checkout master
+07      branch Herramientas
+        checkout Herramientas
+08      create herramientas.txt
+        edit herramientas.txt
+09      add
+        commit "Paso 09"
 10      edit herramientas.txt
 11      stash
 12      push origin DatosPersonales
@@ -13,4 +23,7 @@
                                     fast-forward ya que las ramas DatosPersonales
                                     y Herramientas están por delante de master
 14      add
-        commit "Paso 14"
+15      checkout Herramientas
+16      stash pop
+        edit
+        commit "Paso 16"
